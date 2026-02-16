@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutrici&oacute;n Inteligente - El Sistema Real para Transformar tu Alimentaci&oacute;n y tu Cuerpo</title>
+  <meta name="description" content="Descubre el sistema simple y sostenible para bajar grasa, comer bien y transformar tu cuerpo sin dietas extremas. 160 p&aacute;ginas + 5 bonos exclusivos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <style>
+    /* ==================== RESET & BASE ==================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #1a1a2e;
+      background: #ffffff;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ==================== VARIABLES ==================== */
+    :root {
+      --bg-dark: #0f0f1a;
+      --bg-dark-2: #1a1a2e;
+      --bg-light: #ffffff;
+      --bg-cream: #f8f7f4;
+      --bg-accent-soft: #e8f5e9;
+      --text-dark: #1a1a2e;
+      --text-light: #ffffff;
+      --text-muted: #6b7280;
+      --accent: #22c55e;
+      --accent-hover: #16a34a;
+      --accent-dark: #15803d;
+      --red: #ef4444;
+      --orange: #f59e0b;
+      --radius: 12px;
+      --max-w: 1100px;
+    }
+
+    /* ==================== UTILITY ==================== */
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+    .text-center { text-align: center; }
+    .text-accent { color: var(--accent); }
+    .text-red { color: var(--red); }
+    .text-muted { color: var(--text-muted); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    /* ==================== TOPBAR ==================== */
+    .topbar {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      padding: 10px 24px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .topbar span { color: var(--accent); }
+
+    /* ==================== CTA BUTTON ==================== */
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--accent);
+      color: var(--text-light);
+      font-size: 18px;
+      font-weight: 800;
+      padding: 18px 40px;
+      border-radius: 60px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      box-shadow: 0 4px 24px rgba(34, 197, 94, 0.35);
+      text-align: center;
+      line-height: 1.3;
+    }
+    .cta-btn:hover { background: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(34, 197, 94, 0.45); }
+    .cta-btn:active { transform: translateY(0); }
+    .cta-btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+    .cta-btn-sm { font-size: 15px; padding: 14px 32px; }
+    .cta-btn-sub { display: block; font-size: 12px; font-weight: 500; opacity: 0.85; margin-top: 2px; text-transform: none; letter-spacing: 0; }
+
+    /* ==================== HERO ==================== */
+    .hero {
+      background: linear-gradient(170deg, var(--bg-dark) 0%, var(--bg-dark-2) 100%);
+      color: var(--text-light);
+      padding: 80px 24px 60px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -30%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(34,197,94,0.08) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .hero-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 48px;
+    }
+    .hero-content { flex: 1; position: relative; z-index: 1; }
+    .hero-image { flex: 0 0 380px; position: relative; z-index: 1; }
+    .hero-image img { border-radius: var(--radius); }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(34,197,94,0.15);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 40px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 44px;
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      text-wrap: balance;
+    }
+    .hero h1 em { font-style: normal; color: var(--accent); }
+    .hero .subtitle {
+      font-size: 18px;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 32px;
+      max-width: 520px;
+    }
+    .hero-badges {
+      display: flex;
+      gap: 24px;
+      margin-top: 28px;
+      flex-wrap: wrap;
+    }
+    .hero-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.7);
+    }
+    .hero-badge svg { width: 18px; height: 18px; color: var(--accent); flex-shrink: 0; }
+
+    @media (max-width: 768px) {
+      .hero { padding: 48px 20px 40px; }
+      .hero-inner { flex-direction: column-reverse; gap: 32px; text-align: center; }
+      .hero-image { flex: none; max-width: 280px; margin: 0 auto; }
+      .hero h1 { font-size: 30px; }
+      .hero .subtitle { font-size: 16px; margin-left: auto; margin-right: auto; }
+      .hero-badges { justify-content: center; }
+    }
+
+    /* ==================== SOCIAL PROOF BAR ==================== */
+    .social-bar {
+      background: var(--bg-cream);
+      padding: 20px 24px;
+      text-align: center;
+      border-bottom: 1px solid #e5e5e5;
+    }
+    .social-bar-inner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+    .social-stat {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+    .social-stat svg { width: 20px; height: 20px; color: var(--accent); }
+    .social-stat strong { color: var(--accent); }
+
+    /* ==================== SECTION DEFAULTS ==================== */
+    section { padding: 80px 24px; }
+    .section-tag {
+      display: inline-block;
+      background: rgba(34,197,94,0.1);
+      color: var(--accent-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 40px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      color: var(--text-dark);
+      text-wrap: balance;
+    }
+    .section-subtitle {
+      font-size: 17px;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 48px;
+      line-height: 1.7;
+    }
+    @media (max-width: 768px) {
+      section { padding: 56px 20px; }
+      .section-title { font-size: 28px; }
+    }
+
+    /* ==================== PAIN POINTS ==================== */
+    .pain { background: var(--bg-cream); }
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .pain-card {
+      background: var(--bg-light);
+      border: 1px solid #e5e5e5;
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      transition: all 0.3s ease;
+    }
+    .pain-card:hover { border-color: var(--red); box-shadow: 0 4px 16px rgba(239,68,68,0.08); }
+    .pain-icon {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      background: rgba(239,68,68,0.08);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--red);
+    }
+    .pain-icon svg { width: 20px; height: 20px; }
+    .pain-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .pain-card p { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+    @media (max-width: 768px) {
+      .pain-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ==================== RESULTS ==================== */
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .result-card {
+      background: var(--bg-light);
+      border: 1px solid #e5e5e5;
+      border-radius: var(--radius);
+      padding: 32px 24px;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    .result-card:hover { border-color: var(--accent); box-shadow: 0 8px 32px rgba(34,197,94,0.08); transform: translateY(-4px); }
+    .result-icon {
+      width: 52px;
+      height: 52px;
+      background: var(--bg-accent-soft);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      color: var(--accent);
+    }
+    .result-icon svg { width: 24px; height: 24px; }
+    .result-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+    .result-card p { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+    @media (max-width: 768px) {
+      .results-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ==================== CONTENTS ==================== */
+    .contents { background: var(--bg-dark); color: var(--text-light); }
+    .contents .section-title { color: var(--text-light); }
+    .contents .section-subtitle { color: rgba(255,255,255,0.6); }
+    .contents-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .content-item {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      transition: all 0.3s ease;
+    }
+    .content-item:hover { background: rgba(255,255,255,0.08); border-color: rgba(34,197,94,0.3); }
+    .content-num {
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      background: var(--accent);
+      color: var(--text-light);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 800;
+    }
+    .content-item h3 { font-size: 14px; font-weight: 600; line-height: 1.4; }
+    @media (max-width: 768px) {
+      .contents-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ==================== BONUSES ==================== */
+    .bonuses { background: var(--bg-cream); }
+    .bonuses-intro {
+      max-width: 700px;
+      margin: 0 auto 48px;
+    }
+    .bonuses-intro img { border-radius: var(--radius); margin: 0 auto; max-width: 500px; }
+    .bonus-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .bonus-card {
+      background: var(--bg-light);
+      border: 1px solid #e5e5e5;
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      transition: all 0.3s ease;
+    }
+    .bonus-card:hover { border-color: var(--accent); box-shadow: 0 4px 16px rgba(34,197,94,0.08); }
+    .bonus-num {
+      flex-shrink: 0;
+      width: 52px;
+      height: 52px;
+      background: var(--bg-accent-soft);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--accent-dark);
+    }
+    .bonus-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 2px; }
+    .bonus-card p { font-size: 13px; color: var(--text-muted); }
+    .bonus-tag {
+      margin-left: auto;
+      background: var(--accent);
+      color: var(--text-light);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 40px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    @media (max-width: 640px) {
+      .bonus-card { flex-wrap: wrap; }
+      .bonus-tag { margin-left: 0; margin-top: 8px; }
+    }
+
+    /* ==================== AUTHOR ==================== */
+    .author-section { background: var(--bg-light); }
+    .author-inner {
+      display: flex;
+      gap: 48px;
+      align-items: center;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .author-photo {
+      flex-shrink: 0;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--bg-accent-soft);
+    }
+    .author-info h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .author-info .author-title {
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .author-info p {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+    @media (max-width: 768px) {
+      .author-inner { flex-direction: column; text-align: center; }
+      .author-photo { width: 160px; height: 160px; margin: 0 auto; }
+    }
+
+    /* ==================== TESTIMONIALS ==================== */
+    .testimonials { background: var(--bg-cream); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .testimonial-card {
+      background: var(--bg-light);
+      border: 1px solid #e5e5e5;
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+    .testimonial-stars { color: var(--orange); font-size: 16px; margin-bottom: 12px; display: flex; gap: 2px; }
+    .testimonial-stars svg { width: 16px; height: 16px; fill: var(--orange); }
+    .testimonial-card blockquote {
+      font-size: 14px;
+      color: var(--text-dark);
+      line-height: 1.6;
+      margin-bottom: 16px;
+      font-style: italic;
+    }
+    .testimonial-author {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+    .testimonial-author span { color: var(--text-muted); font-weight: 400; }
+    @media (max-width: 768px) {
+      .testimonials-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ==================== PRICING ==================== */
+    .pricing { background: var(--bg-dark); color: var(--text-light); }
+    .pricing .section-title { color: var(--text-light); }
+    .pricing-box {
+      max-width: 560px;
+      margin: 0 auto;
+      background: rgba(255,255,255,0.04);
+      border: 2px solid rgba(34,197,94,0.3);
+      border-radius: 20px;
+      padding: 48px 40px;
+      text-align: center;
+    }
+    .pricing-includes {
+      text-align: left;
+      margin-bottom: 32px;
+    }
+    .pricing-includes li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 0;
+      font-size: 15px;
+      color: rgba(255,255,255,0.85);
+    }
+    .pricing-includes li svg { width: 20px; height: 20px; color: var(--accent); flex-shrink: 0; }
+    .pricing-value-line {
+      font-size: 14px;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 8px;
+    }
+    .pricing-value-line s { color: var(--red); }
+    .pricing-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 56px;
+      font-weight: 900;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .pricing-price .currency { font-size: 28px; vertical-align: top; }
+    .pricing-installments {
+      font-size: 14px;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 32px;
+    }
+    .pricing-badge {
+      display: inline-block;
+      background: rgba(34,197,94,0.15);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 20px;
+      border-radius: 40px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 640px) {
+      .pricing-box { padding: 36px 24px; }
+      .pricing-price { font-size: 44px; }
+    }
+
+    /* ==================== GUARANTEE ==================== */
+    .guarantee { background: var(--bg-light); }
+    .guarantee-box {
+      max-width: 700px;
+      margin: 0 auto;
+      background: var(--bg-accent-soft);
+      border: 2px solid var(--accent);
+      border-radius: 20px;
+      padding: 48px;
+      text-align: center;
+    }
+    .guarantee-icon {
+      width: 72px;
+      height: 72px;
+      background: var(--accent);
+      color: var(--text-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+    }
+    .guarantee-icon svg { width: 36px; height: 36px; }
+    .guarantee-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .guarantee-box p { font-size: 15px; color: var(--text-muted); line-height: 1.7; max-width: 520px; margin: 0 auto; }
+    @media (max-width: 640px) {
+      .guarantee-box { padding: 32px 24px; }
+    }
+
+    /* ==================== FAQ ==================== */
+    .faq { background: var(--bg-cream); }
+    .faq-list {
+      max-width: 700px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      background: var(--bg-light);
+      border: 1px solid #e5e5e5;
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-dark);
+      text-align: left;
+      font-family: inherit;
+    }
+    .faq-question:hover { background: var(--bg-cream); }
+    .faq-question svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+      color: var(--text-muted);
+    }
+    .faq-item.active .faq-question svg { transform: rotate(45deg); }
+    .faq-answer {
+      display: none;
+      padding: 0 24px 20px;
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+    .faq-item.active .faq-answer { display: block; }
+
+    /* ==================== FINAL CTA ==================== */
+    .final-cta {
+      background: linear-gradient(170deg, var(--bg-dark) 0%, var(--bg-dark-2) 100%);
+      color: var(--text-light);
+      text-align: center;
+      padding: 80px 24px;
+    }
+    .final-cta .section-title { color: var(--text-light); }
+    .final-cta p {
+      color: rgba(255,255,255,0.65);
+      font-size: 17px;
+      max-width: 550px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+    }
+
+    /* ==================== FOOTER ==================== */
+    footer {
+      background: var(--bg-dark);
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 13px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    footer a { color: var(--accent); }
+    footer p + p { margin-top: 6px; }
+
+    /* ==================== FLOATING CTA ==================== */
+    .floating-cta {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(15,15,26,0.95);
+      backdrop-filter: blur(12px);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      z-index: 100;
+      border-top: 1px solid rgba(34,197,94,0.2);
+      transform: translateY(100%);
+      transition: transform 0.4s ease;
+    }
+    .floating-cta.visible { transform: translateY(0); }
+    .floating-cta .price-tag {
+      color: var(--text-light);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .floating-cta .price-tag s { color: var(--red); opacity: 0.7; margin-right: 6px; font-size: 13px; }
+    .floating-cta .price-tag strong { color: var(--accent); font-size: 20px; }
+
+    @media (max-width: 640px) {
+      .floating-cta { flex-direction: column; gap: 8px; padding: 12px 16px; }
+      .floating-cta .cta-btn { width: 100%; font-size: 14px; padding: 14px 20px; }
+    }
+
+    /* ==================== ANIMATIONS ==================== */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==================== FOMO: STOCK BAR ==================== */
+    .stock-bar {
+      background: #1c1c2e;
+      padding: 14px 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .stock-bar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .stock-bar-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.8);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .stock-bar-label svg { width: 16px; height: 16px; color: var(--red); }
+    .stock-bar-label .stock-count { color: var(--red); font-weight: 800; font-size: 15px; }
+    .stock-progress-track {
+      flex: 0 0 200px;
+      height: 8px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .stock-progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--red), #f97316);
+      border-radius: 4px;
+      transition: width 1s ease;
+    }
+    .stock-urgency-text {
+      font-size: 11px;
+      color: var(--red);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      animation: pulse-text 2s ease infinite;
+    }
+    @keyframes pulse-text {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+    @media (max-width: 640px) {
+      .stock-progress-track { flex: 1 1 100%; }
+    }
+
+    /* ==================== FOMO: PURCHASE NOTIFICATION ==================== */
+    .purchase-toast {
+      position: fixed;
+      bottom: 90px;
+      left: 24px;
+      background: var(--bg-light);
+      border: 1px solid #e5e5e5;
+      border-radius: var(--radius);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+      z-index: 200;
+      transform: translateX(-120%);
+      opacity: 0;
+      transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+      max-width: 340px;
+    }
+    .purchase-toast.show {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    .purchase-toast-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--bg-accent-soft);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .purchase-toast-icon svg { width: 20px; height: 20px; color: var(--accent); }
+    .purchase-toast-content { line-height: 1.4; }
+    .purchase-toast-name { font-weight: 700; font-size: 13px; color: var(--text-dark); }
+    .purchase-toast-action { font-size: 12px; color: var(--text-muted); }
+    .purchase-toast-time { font-size: 11px; color: var(--accent); font-weight: 600; }
+    .purchase-toast-close {
+      position: absolute;
+      top: 6px;
+      right: 8px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--text-muted);
+      padding: 2px;
+      line-height: 1;
+    }
+    .purchase-toast-close svg { width: 14px; height: 14px; }
+    @media (max-width: 640px) {
+      .purchase-toast { left: 12px; right: 12px; max-width: none; bottom: 80px; }
+    }
+
+    /* ==================== FOMO: SALES PROGRESS (in pricing) ==================== */
+    .sales-progress {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .sales-progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .sales-progress-label {
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      font-weight: 500;
+    }
+    .sales-progress-count {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--orange);
+    }
+    .sales-progress-track {
+      height: 10px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 5px;
+      overflow: hidden;
+      position: relative;
+    }
+    .sales-progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent), #4ade80);
+      border-radius: 5px;
+      transition: width 2s ease;
+      position: relative;
+    }
+    .sales-progress-fill::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 0;
+      bottom: 0;
+      width: 20px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3));
+      animation: shimmer 2s ease infinite;
+    }
+    @keyframes shimmer {
+      0%, 100% { opacity: 0; }
+      50% { opacity: 1; }
+    }
+    .sales-progress-text {
+      font-size: 12px;
+      color: var(--red);
+      font-weight: 600;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .sales-progress-text svg { width: 14px; height: 14px; }
+
+    /* ==================== FOMO: VIEWERS LIVE ==================== */
+    .viewers-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(239, 68, 68, 0.1);
+      border: 1px solid rgba(239, 68, 68, 0.2);
+      border-radius: 40px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--red);
+      margin-bottom: 20px;
+    }
+    .viewers-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--red);
+      border-radius: 50%;
+      animation: live-pulse 1.5s ease infinite;
+    }
+    @keyframes live-pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+
+    /* ==================== FOMO: LAST PURCHASED ==================== */
+    .last-purchased {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.5);
+      margin-top: 16px;
+    }
+    .last-purchased svg { width: 14px; height: 14px; color: var(--accent); }
+    .last-purchased strong { color: var(--accent); }
+
+    /* ==================== FOMO: SCARCITY ALERT ==================== */
+    .scarcity-alert {
+      max-width: 560px;
+      margin: 20px auto 0;
+      background: rgba(239, 68, 68, 0.08);
+      border: 1px solid rgba(239, 68, 68, 0.2);
+      border-radius: var(--radius);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .scarcity-alert svg {
+      width: 24px;
+      height: 24px;
+      color: var(--red);
+      flex-shrink: 0;
+    }
+    .scarcity-alert-text {
+      font-size: 13px;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.5;
+    }
+    .scarcity-alert-text strong { color: var(--red); }
+
+    /* ==================== COUNTDOWN ==================== */
+    .countdown-bar {
+      background: var(--accent);
+      color: var(--text-light);
+      text-align: center;
+      padding: 12px 24px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .countdown-timer {
+      display: inline-flex;
+      gap: 6px;
+      margin-left: 8px;
+    }
+    .countdown-unit {
+      background: rgba(0,0,0,0.2);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+      min-width: 32px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== TOPBAR ====== -->
+  <div class="topbar" role="banner">
+    Oferta de lanzamiento por tiempo limitado &mdash; <span>50% OFF</span>
+  </div>
+
+  <!-- ====== COUNTDOWN ====== -->
+  <div class="countdown-bar" aria-live="polite">
+    La oferta termina en:
+    <span class="countdown-timer" id="countdown">
+      <span class="countdown-unit" id="cd-hours">02</span>:
+      <span class="countdown-unit" id="cd-mins">00</span>:
+      <span class="countdown-unit" id="cd-secs">00</span>
+    </span>
+  </div>
+
+  <!-- ====== STOCK BAR ====== -->
+  <div class="stock-bar" aria-live="polite">
+    <div class="stock-bar-inner">
+      <span class="stock-bar-label">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z"/></svg>
+        Solo quedan <span class="stock-count" id="stockCount">23</span> unidades al precio de lanzamiento
+      </span>
+      <div class="stock-progress-track">
+        <div class="stock-progress-fill" id="stockProgressFill" style="width: 23%"></div>
+      </div>
+      <span class="stock-urgency-text">Stock agotandose</span>
+    </div>
+  </div>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="viewers-live">
+          <span class="viewers-dot"></span>
+          <span id="viewersCount">47</span> personas viendo esta pagina ahora
+        </div>
+        <span class="hero-tag">Nuevo Ebook 2025</span>
+        <h1>Nutrici&oacute;n Inteligente: El Sistema Real para <em>Transformar tu Alimentaci&oacute;n</em> y tu Cuerpo</h1>
+        <p class="subtitle">Descubr&iacute; c&oacute;mo comer bien, bajar grasa y mejorar tu cuerpo sin dietas extremas ni restricciones. No es una dieta. Es un sistema simple y sostenible de 160 p&aacute;ginas.</p>
+        <a href="#precio" class="cta-btn" aria-label="Comprar el ebook ahora">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/></svg>
+          <span>Quiero Mi Ebook Ahora<span class="cta-btn-sub">Acceso inmediato por correo</span></span>
+        </a>
+        <div class="hero-badges">
+          <div class="hero-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+            160 p&aacute;ginas
+          </div>
+          <div class="hero-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+            PDF descargable
+          </div>
+          <div class="hero-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+            5 bonos gratis
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="/images/ebook-mockup.png" alt="El Codigo Nutricion - libro, recetario saludable, postres sin TACC y tracker de habitos" width="480" height="340" style="border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,0.3);">
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SOCIAL PROOF BAR ====== -->
+  <div class="social-bar">
+    <div class="social-bar-inner">
+      <div class="social-stat">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z"/></svg>
+        +<strong>2,500</strong>&nbsp;personas transformadas
+      </div>
+      <div class="social-stat">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+        <strong>4.9</strong>/5 valoraci&oacute;n promedio
+      </div>
+      <div class="social-stat">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></svg>
+        Pago <strong>100% seguro</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== PAIN POINTS ====== -->
+  <section class="pain" id="problemas">
+    <div class="container text-center">
+      <span class="section-tag">El problema</span>
+      <h2 class="section-title">Si te sentiste identificado/a con esto...<br>este ebook es para vos</h2>
+      <p class="section-subtitle">Miles de personas viven exactamente lo mismo. No es tu culpa &mdash; es la informaci&oacute;n confusa que hay ah&iacute; afuera.</p>
+    </div>
+    <div class="pain-grid container fade-up">
+      <div class="pain-card">
+        <div class="pain-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z"/></svg>
+        </div>
+        <div>
+          <h3>No sab&eacute;s qu&eacute; comer</h3>
+          <p>Cada d&iacute;a es un dilema: qu&eacute; cocino, qu&eacute; es sano, qu&eacute; engorda... y termin&aacute;s comiendo cualquier cosa.</p>
+        </div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z"/></svg>
+        </div>
+        <div>
+          <h3>Informaci&oacute;n contradictoria</h3>
+          <p>Un d&iacute;a dicen que el huevo es malo, al otro que es bueno. Tanta confusi&oacute;n te paraliza.</p>
+        </div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182"/></svg>
+        </div>
+        <div>
+          <h3>Efecto rebote constante</h3>
+          <p>Prob&aacute;s dietas, baj&aacute;s un poco, y despu&eacute;s recuper&aacute;s todo el peso (y a veces m&aacute;s).</p>
+        </div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+        </div>
+        <div>
+          <h3>No ten&eacute;s tiempo</h3>
+          <p>Tu rutina es exigente y no ten&eacute;s tiempo para cocinar recetas complicadas ni contar calor&iacute;as.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== RESULTS ====== -->
+  <section class="results" id="resultados">
+    <div class="container text-center">
+      <span class="section-tag">Lo que vas a lograr</span>
+      <h2 class="section-title">Esto es lo que vas a aprender<br>con Nutrici&oacute;n Inteligente</h2>
+      <p class="section-subtitle">Un sistema paso a paso para que la alimentaci&oacute;n deje de ser un problema y se convierta en tu mejor herramienta.</p>
+    </div>
+    <div class="results-grid container fade-up">
+      <div class="result-card">
+        <div class="result-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 0 1-6.364 0M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75Zm-.375 0h.008v.015h-.008V9.75Z"/></svg>
+        </div>
+        <h3>Com&eacute; sin dejar de disfrutar</h3>
+        <p>Aprender&aacute;s a elegir bien sin renunciar al placer de comer rico.</p>
+      </div>
+      <div class="result-card">
+        <div class="result-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z"/></svg>
+        </div>
+        <h3>Baj&aacute; grasa sin dietas estrictas</h3>
+        <p>Entender&aacute;s c&oacute;mo funciona la p&eacute;rdida de grasa de forma real y sostenible.</p>
+      </div>
+      <div class="result-card">
+        <div class="result-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5"/></svg>
+        </div>
+        <h3>Organiz&aacute; tu semana f&aacute;cil</h3>
+        <p>Un m&eacute;todo pr&aacute;ctico para planificar comidas sin estr&eacute;s.</p>
+      </div>
+      <div class="result-card">
+        <div class="result-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z"/></svg>
+        </div>
+        <h3>Arm&aacute; platos equilibrados</h3>
+        <p>Vas a saber armar un plato completo sin necesidad de balanza ni calculadora.</p>
+      </div>
+      <div class="result-card">
+        <div class="result-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.455 2.456L21.75 6l-1.036.259a3.375 3.375 0 0 0-2.455 2.456ZM16.894 20.567 16.5 21.75l-.394-1.183a2.25 2.25 0 0 0-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 0 0 1.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 0 0 1.423 1.423l1.183.394-1.183.394a2.25 2.25 0 0 0-1.423 1.423Z"/></svg>
+        </div>
+        <h3>Dej&aacute; de vivir a dieta</h3>
+        <p>Cambi&aacute; el chip de &ldquo;estar a dieta&rdquo; por un estilo de vida que se mantiene solo.</p>
+      </div>
+      <div class="result-card">
+        <div class="result-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"/></svg>
+        </div>
+        <h3>Cre&aacute; h&aacute;bitos sostenibles</h3>
+        <p>Pasos concretos para que los buenos h&aacute;bitos se queden para siempre.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTENTS ====== -->
+  <section class="contents" id="contenido">
+    <div class="container text-center">
+      <span class="section-tag">Dentro del ebook</span>
+      <h2 class="section-title">160 p&aacute;ginas de conocimiento<br>pr&aacute;ctico y aplicable</h2>
+      <p class="section-subtitle">Todo lo que necesit&aacute;s saber para tomar el control de tu alimentaci&oacute;n, explicado de forma simple.</p>
+    </div>
+    <div class="contents-grid container fade-up">
+      <div class="content-item">
+        <div class="content-num">1</div>
+        <div><h3>Bases de la nutrici&oacute;n explicadas de forma simple</h3></div>
+      </div>
+      <div class="content-item">
+        <div class="content-num">2</div>
+        <div><h3>C&oacute;mo funciona realmente la p&eacute;rdida de grasa</h3></div>
+      </div>
+      <div class="content-item">
+        <div class="content-num">3</div>
+        <div><h3>C&oacute;mo crear platos saludables y equilibrados</h3></div>
+      </div>
+      <div class="content-item">
+        <div class="content-num">4</div>
+        <div><h3>Gu&iacute;a de porciones sin necesidad de balanza</h3></div>
+      </div>
+      <div class="content-item">
+        <div class="content-num">5</div>
+        <div><h3>Organizaci&oacute;n de alimentaci&oacute;n semanal</h3></div>
+      </div>
+      <div class="content-item">
+        <div class="content-num">6</div>
+        <div><h3>C&oacute;mo leer etiquetas nutricionales</h3></div>
+      </div>
+      <div class="content-item">
+        <div class="content-num">7</div>
+        <div><h3>C&oacute;mo comer bien fuera de casa</h3></div>
+      </div>
+      <div class="content-item">
+        <div class="content-num">8</div>
+        <div><h3>Planificaci&oacute;n f&aacute;cil de comidas diarias</h3></div>
+      </div>
+      <div class="content-item">
+        <div class="content-num">9</div>
+        <div><h3>Recetas saludables, dulces y ensaladas</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BONUSES ====== -->
+  <section class="bonuses" id="bonos">
+    <div class="container text-center">
+      <span class="section-tag">Bonos exclusivos</span>
+      <h2 class="section-title">Adem&aacute;s del ebook, recib&iacute;s<br>5 bonos GRATIS</h2>
+      <p class="section-subtitle">Valorados en m&aacute;s de $15,000, pero hoy los recib&iacute;s completamente gratis con tu compra.</p>
+    </div>
+    <div class="bonuses-intro text-center fade-up">
+      <img src="/images/bonuses-mockup.jpg" alt="Colecci&oacute;n de 5 ebooks bonus incluidos con Nutrici&oacute;n Inteligente" width="500" height="333">
+    </div>
+    <div class="bonus-list container fade-up">
+      <div class="bonus-card">
+        <div class="bonus-num">01</div>
+        <div>
+          <h3>Recetas Dulces Saludables</h3>
+          <p>30 recetas para disfrutar sin culpa</p>
+        </div>
+        <span class="bonus-tag">Gratis</span>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-num">02</div>
+        <div>
+          <h3>Panader&iacute;a Saludable</h3>
+          <p>10 recetas de panificados nutritivos</p>
+        </div>
+        <span class="bonus-tag">Gratis</span>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-num">03</div>
+        <div>
+          <h3>Organizaci&oacute;n de Comidas Semanales</h3>
+          <p>Planific&aacute; toda tu semana en minutos</p>
+        </div>
+        <span class="bonus-tag">Gratis</span>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-num">04</div>
+        <div>
+          <h3>Lista de Supermercado Inteligente</h3>
+          <p>Compr&aacute; solo lo que necesit&aacute;s</p>
+        </div>
+        <span class="bonus-tag">Gratis</span>
+      </div>
+      <div class="bonus-card">
+        <div class="bonus-num">05</div>
+        <div>
+          <h3>Mini Gu&iacute;a: C&oacute;mo Empezar desde Cero</h3>
+          <p>El primer paso para cambiar tu alimentaci&oacute;n hoy</p>
+        </div>
+        <span class="bonus-tag">Gratis</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== AUTHOR ====== -->
+  <section class="author-section">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:40px;">
+        <span class="section-tag">Sobre el autor</span>
+      </div>
+      <div class="author-inner fade-up">
+        <img src="/images/author.jpg" alt="Lic. Tom&aacute;s G&oacute;mez, nutricionista y autor de Nutrici&oacute;n Inteligente" class="author-photo" width="200" height="200">
+        <div class="author-info">
+          <h3>Lic. Tom&aacute;s G&oacute;mez</h3>
+          <p class="author-title">Licenciado en Nutrici&oacute;n &bull; Especialista en Recomposici&oacute;n Corporal</p>
+          <p>Con m&aacute;s de 8 a&ntilde;os de experiencia ayudando a personas reales a transformar su relaci&oacute;n con la comida. No creo en dietas m&aacute;gicas ni restricciones absurdas. Creo en la educaci&oacute;n nutricional como herramienta de cambio real. Este ebook es todo lo que aprend&iacute; trabajando con miles de pacientes, resumido en un sistema pr&aacute;ctico que cualquier persona puede aplicar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TESTIMONIALS ====== -->
+  <section class="testimonials" id="testimonios">
+    <div class="container text-center">
+      <span class="section-tag">Testimonios reales</span>
+      <h2 class="section-title">Lo que dicen quienes ya lo leyeron</h2>
+      <p class="section-subtitle">M&aacute;s de 2,500 personas ya transformaron su alimentaci&oacute;n con este sistema.</p>
+    </div>
+    <div class="testimonials-grid container fade-up">
+      <div class="testimonial-card">
+        <div class="testimonial-stars" aria-label="5 estrellas">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+        </div>
+        <blockquote>&ldquo;Por fin entend&iacute; c&oacute;mo comer bien sin volverme loca. Baj&eacute; 6 kilos en dos meses sin pasar hambre. Lo recomiendo al 100%.&rdquo;</blockquote>
+        <p class="testimonial-author">Sof&iacute;a M. <span>&mdash; Buenos Aires</span></p>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars" aria-label="5 estrellas">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+        </div>
+        <blockquote>&ldquo;Soy entrenador personal y este ebook es lo que le recomiendo a todos mis clientes. Sencillo, claro y efectivo. Lo mejor que le&iacute; en a&ntilde;os.&rdquo;</blockquote>
+        <p class="testimonial-author">Mart&iacute;n R. <span>&mdash; C&oacute;rdoba</span></p>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars" aria-label="5 estrellas">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+        </div>
+        <blockquote>&ldquo;Ten&iacute;a miedo de gastar plata en otro ebook m&aacute;s, pero este vale cada peso. La parte de porciones sin balanza me cambio la vida.&rdquo;</blockquote>
+        <p class="testimonial-author">Camila L. <span>&mdash; Rosario</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PRICING ====== -->
+  <section class="pricing" id="precio">
+    <div class="container text-center">
+      <span class="section-tag">Oferta especial</span>
+      <h2 class="section-title">Todo esto por un precio<br>que no vas a creer</h2>
+    </div>
+    <div class="pricing-box fade-up">
+      <span class="pricing-badge">50% de descuento &mdash; Oferta limitada</span>
+      <ul class="pricing-includes">
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+          Ebook Nutrici&oacute;n Inteligente (160 p&aacute;ginas)
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+          BONO: Recetas Dulces Saludables (30 recetas)
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+          BONO: Panader&iacute;a Saludable (10 recetas)
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+          BONO: Gu&iacute;a de Organizaci&oacute;n Semanal
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+          BONO: Lista de Supermercado Inteligente
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+          BONO: Mini Gu&iacute;a C&oacute;mo Empezar desde Cero
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"/></svg>
+          Acceso inmediato por correo electr&oacute;nico
+        </li>
+      </ul>
+      <p class="pricing-value-line">Valor real: <s>$29,997 ARS</s></p>
+      <div class="pricing-price"><span class="currency">$</span>14,997<span style="font-size:18px;font-family:'Inter',sans-serif;font-weight:500;color:rgba(255,255,255,0.5);"> ARS</span></div>
+      <p class="pricing-installments">o hasta 3 cuotas sin inter&eacute;s con MercadoPago</p>
+      <a href="#" class="cta-btn" aria-label="Comprar ahora por $14,997">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Z"/></svg>
+        <span>Comprar Ahora &mdash; $14,997<span class="cta-btn-sub">Pago seguro con MercadoPago</span></span>
+      </a>
+
+      <!-- Sales Progress -->
+      <div class="sales-progress">
+        <div class="sales-progress-header">
+          <span class="sales-progress-label">Ventas de hoy</span>
+          <span class="sales-progress-count" id="salesCount">77 de 100 vendidos</span>
+        </div>
+        <div class="sales-progress-track">
+          <div class="sales-progress-fill" id="salesProgressFill" style="width: 77%"></div>
+        </div>
+        <p class="sales-progress-text">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0 1 12 21 8.25 8.25 0 0 1 6.038 7.047 8.287 8.287 0 0 0 9 9.601a8.983 8.983 0 0 1 3.361-6.867 8.21 8.21 0 0 0 3 2.48Z"/></svg>
+          Alta demanda &mdash; este precio no durara mucho
+        </p>
+      </div>
+
+      <!-- Last purchased -->
+      <div class="last-purchased">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+        Ultima compra: hace <strong id="lastPurchaseTime">3 minutos</strong>
+      </div>
+    </div>
+
+    <!-- Scarcity Alert -->
+    <div class="scarcity-alert fade-up">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z"/></svg>
+      <p class="scarcity-alert-text">
+        <strong>Atencion:</strong> Quedan menos de <strong id="scarcityCount">23</strong> unidades a este precio. Cuando se agoten, el precio vuelve a <strong>$29,997 ARS</strong>. No podemos garantizar esta oferta por mucho mas tiempo.
+      </p>
+    </div>
+  </section>
+
+  <!-- ====== GUARANTEE ====== -->
+  <section class="guarantee">
+    <div class="container">
+      <div class="guarantee-box fade-up">
+        <div class="guarantee-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></svg>
+        </div>
+        <h3>Garant&iacute;a de 7 d&iacute;as</h3>
+        <p>Si dentro de los primeros 7 d&iacute;as sent&iacute;s que este ebook no es para vos, te devolvemos el 100% de tu dinero. Sin preguntas, sin complicaciones. Tu inversi&oacute;n est&aacute; completamente protegida.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FAQ ====== -->
+  <section class="faq" id="preguntas">
+    <div class="container text-center">
+      <span class="section-tag">Preguntas frecuentes</span>
+      <h2 class="section-title">Resolvemos tus dudas</h2>
+      <p class="section-subtitle">Si no encontr&aacute;s tu respuesta, escrib&iacute;nos por Instagram.</p>
+    </div>
+    <div class="faq-list container">
+      <div class="faq-item active">
+        <button class="faq-question" aria-expanded="true">
+          &iquest;En qu&eacute; formato recibo el ebook?
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Recib&iacute;s un archivo PDF descargable directamente en tu correo electr&oacute;nico. Pod&eacute;s leerlo en tu celular, tablet o computadora, cuando y donde quieras.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          &iquest;Es una dieta espec&iacute;fica?
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>No. No es un plan de comidas r&iacute;gido. Es un sistema educativo que te ense&ntilde;a a tomar tus propias decisiones nutricionales de forma inteligente y sostenible.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          &iquest;Sirve si no s&eacute; nada de nutrici&oacute;n?
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>S&iacute;, est&aacute; dise&ntilde;ado especialmente para personas sin conocimientos previos. Todo se explica de forma simple, paso a paso y con ejemplos pr&aacute;cticos.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          &iquest;C&oacute;mo es el pago?
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>El pago es 100% seguro a trav&eacute;s de MercadoPago. Pod&eacute;s pagar con tarjeta de cr&eacute;dito, d&eacute;bito o transferencia bancaria. Tambi&eacute;n pod&eacute;s pagar en hasta 3 cuotas sin inter&eacute;s.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          &iquest;Cu&aacute;ndo recibo el ebook?
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Inmediatamente despu&eacute;s de confirmar el pago. Recib&iacute;s un email autom&aacute;tico con el enlace de descarga del ebook y todos los bonos.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          &iquest;Tiene garant&iacute;a?
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>S&iacute;, 7 d&iacute;as de garant&iacute;a total. Si no te gusta, te devolvemos el 100% de tu dinero sin preguntas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FINAL CTA ====== -->
+  <section class="final-cta">
+    <div class="container">
+      <h2 class="section-title">Tu transformaci&oacute;n empieza<br>con una decisi&oacute;n</h2>
+      <p>No necesit&aacute;s m&aacute;s dietas. Necesit&aacute;s entender c&oacute;mo funciona tu cuerpo. Este ebook te da las herramientas para lograrlo de forma simple y definitiva.</p>
+      <a href="#precio" class="cta-btn" aria-label="Comprar el ebook y empezar hoy">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.631 8.41m5.96 5.96a14.926 14.926 0 0 1-5.841 2.58m-.119-8.54a6 6 0 0 0-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 0 0-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 0 1-2.448-2.448 14.9 14.9 0 0 1 .06-.312m-2.24 2.39a4.493 4.493 0 0 0-1.757 4.306 4.493 4.493 0 0 0 4.306-1.758M16.5 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"/></svg>
+        <span>Quiero Empezar Hoy &mdash; $14,997<span class="cta-btn-sub">Acceso inmediato + 5 bonos gratis</span></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>&copy; 2025 Nutrici&oacute;n Inteligente &mdash; Lic. Tom&aacute;s G&oacute;mez. Todos los derechos reservados.</p>
+    <p>Este producto no reemplaza el asesoramiento m&eacute;dico profesional. Consult&aacute; con un profesional de la salud antes de realizar cambios en tu alimentaci&oacute;n.</p>
+  </footer>
+
+  <!-- ====== PURCHASE NOTIFICATION TOAST ====== -->
+  <div class="purchase-toast" id="purchaseToast" role="status" aria-live="polite">
+    <button class="purchase-toast-close" id="toastClose" aria-label="Cerrar notificacion">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
+    </button>
+    <div class="purchase-toast-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+    </div>
+    <div class="purchase-toast-content">
+      <p class="purchase-toast-name" id="toastName">Sofia M. de Buenos Aires</p>
+      <p class="purchase-toast-action">compro Nutricion Inteligente</p>
+      <p class="purchase-toast-time" id="toastTime">hace 2 minutos</p>
+    </div>
+  </div>
+
+  <!-- ====== FLOATING CTA ====== -->
+  <div class="floating-cta" id="floatingCta" aria-hidden="true">
+    <div class="price-tag">
+      <s>$29,997</s> <strong>$14,997 ARS</strong>
+    </div>
+    <a href="#precio" class="cta-btn cta-btn-sm">Comprar Ahora</a>
+  </div>
+
+  <!-- ====== JAVASCRIPT ====== -->
+  <script>
+    // ---- COUNTDOWN TIMER ----
+    (function() {
+      var hours = 2, mins = 0, secs = 0;
+      var total = hours * 3600 + mins * 60 + secs;
+
+      function update() {
+        if (total <= 0) { total = 0; }
+        var h = Math.floor(total / 3600);
+        var m = Math.floor((total % 3600) / 60);
+        var s = total % 60;
+        document.getElementById('cd-hours').textContent = h.toString().padStart(2, '0');
+        document.getElementById('cd-mins').textContent = m.toString().padStart(2, '0');
+        document.getElementById('cd-secs').textContent = s.toString().padStart(2, '0');
+        if (total > 0) { total--; }
+      }
+      update();
+      setInterval(update, 1000);
+    })();
+
+    // ---- FAQ ACCORDION ----
+    document.querySelectorAll('.faq-question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = this.parentElement;
+        var isActive = item.classList.contains('active');
+
+        document.querySelectorAll('.faq-item').forEach(function(el) {
+          el.classList.remove('active');
+          el.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+
+        if (!isActive) {
+          item.classList.add('active');
+          this.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // ---- FLOATING CTA ----
+    (function() {
+      var floating = document.getElementById('floatingCta');
+      var hero = document.getElementById('hero');
+
+      window.addEventListener('scroll', function() {
+        var heroBottom = hero.getBoundingClientRect().bottom;
+        if (heroBottom < 0) {
+          floating.classList.add('visible');
+          floating.setAttribute('aria-hidden', 'false');
+        } else {
+          floating.classList.remove('visible');
+          floating.setAttribute('aria-hidden', 'true');
+        }
+      });
+    })();
+
+    // ---- FADE-UP ON SCROLL ----
+    (function() {
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.15 });
+
+      document.querySelectorAll('.fade-up').forEach(function(el) {
+        observer.observe(el);
+      });
+    })();
+
+    // ---- FOMO: STOCK COUNTDOWN (decreasing units) ----
+    (function() {
+      var stock = 23;
+      var stockEl = document.getElementById('stockCount');
+      var stockFill = document.getElementById('stockProgressFill');
+      var scarcityEl = document.getElementById('scarcityCount');
+
+      function updateStock() {
+        if (stock > 3) {
+          stock--;
+          stockEl.textContent = stock;
+          stockFill.style.width = stock + '%';
+          if (scarcityEl) scarcityEl.textContent = stock;
+        }
+      }
+
+      // Decrease stock every 45-90 seconds randomly
+      function scheduleNext() {
+        var delay = 45000 + Math.random() * 45000;
+        setTimeout(function() {
+          updateStock();
+          scheduleNext();
+        }, delay);
+      }
+      scheduleNext();
+    })();
+
+    // ---- FOMO: LIVE VIEWERS (fluctuating) ----
+    (function() {
+      var viewersEl = document.getElementById('viewersCount');
+      var base = 47;
+
+      setInterval(function() {
+        var change = Math.floor(Math.random() * 7) - 3; // -3 to +3
+        base = Math.max(28, Math.min(63, base + change));
+        viewersEl.textContent = base;
+      }, 4000);
+    })();
+
+    // ---- FOMO: PURCHASE NOTIFICATIONS ----
+    (function() {
+      var toast = document.getElementById('purchaseToast');
+      var nameEl = document.getElementById('toastName');
+      var timeEl = document.getElementById('toastTime');
+      var closeBtn = document.getElementById('toastClose');
+
+      var buyers = [
+        { name: 'Sofia M.', city: 'Buenos Aires' },
+        { name: 'Martin R.', city: 'Cordoba' },
+        { name: 'Camila L.', city: 'Rosario' },
+        { name: 'Luciano G.', city: 'Mendoza' },
+        { name: 'Valentina P.', city: 'La Plata' },
+        { name: 'Franco D.', city: 'Tucuman' },
+        { name: 'Agustina B.', city: 'Santa Fe' },
+        { name: 'Nicolas V.', city: 'Mar del Plata' },
+        { name: 'Florencia S.', city: 'Salta' },
+        { name: 'Matias K.', city: 'Neuquen' },
+        { name: 'Carolina T.', city: 'San Juan' },
+        { name: 'Rodrigo A.', city: 'Bahia Blanca' },
+      ];
+
+      var times = [
+        'hace 1 minuto',
+        'hace 2 minutos',
+        'hace 3 minutos',
+        'hace 5 minutos',
+        'hace 8 minutos',
+        'hace 12 minutos',
+        'hace 15 minutos',
+      ];
+
+      var dismissed = false;
+
+      closeBtn.addEventListener('click', function() {
+        toast.classList.remove('show');
+        dismissed = true;
+        // Re-enable after 60 seconds
+        setTimeout(function() { dismissed = false; }, 60000);
+      });
+
+      function showNotification() {
+        if (dismissed) return;
+        var buyer = buyers[Math.floor(Math.random() * buyers.length)];
+        var time = times[Math.floor(Math.random() * times.length)];
+
+        nameEl.textContent = buyer.name + ' de ' + buyer.city;
+        timeEl.textContent = time;
+
+        toast.classList.add('show');
+
+        // Auto-hide after 6 seconds
+        setTimeout(function() {
+          toast.classList.remove('show');
+        }, 6000);
+      }
+
+      // First notification after 8 seconds
+      setTimeout(showNotification, 8000);
+
+      // Then every 25-50 seconds
+      function scheduleNext() {
+        var delay = 25000 + Math.random() * 25000;
+        setTimeout(function() {
+          showNotification();
+          scheduleNext();
+        }, delay);
+      }
+      setTimeout(function() { scheduleNext(); }, 14000);
+    })();
+
+    // ---- FOMO: SALES PROGRESS (slowly increasing) ----
+    (function() {
+      var sold = 77;
+      var total = 100;
+      var fillEl = document.getElementById('salesProgressFill');
+      var countEl = document.getElementById('salesCount');
+
+      function updateSales() {
+        if (sold < 97) {
+          sold++;
+          fillEl.style.width = sold + '%';
+          countEl.textContent = sold + ' de ' + total + ' vendidos';
+        }
+      }
+
+      // Increase every 60-120 seconds
+      function scheduleNext() {
+        var delay = 60000 + Math.random() * 60000;
+        setTimeout(function() {
+          updateSales();
+          scheduleNext();
+        }, delay);
+      }
+      scheduleNext();
+    })();
+
+    // ---- FOMO: LAST PURCHASE TIME (random updates) ----
+    (function() {
+      var el = document.getElementById('lastPurchaseTime');
+      var mins = 3;
+
+      setInterval(function() {
+        // Randomly reset to small number (simulating new purchase)
+        if (Math.random() < 0.3) {
+          mins = 1;
+        } else {
+          mins = Math.min(mins + 1, 12);
+        }
+        el.textContent = mins === 1 ? '1 minuto' : mins + ' minutos';
+      }, 15000);
+    })();
+  </script>
+</body>
+</html>
